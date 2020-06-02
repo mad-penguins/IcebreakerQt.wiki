@@ -1,5 +1,3 @@
-# REST API reference
-
 Antarctica designed as a server-client application, so it has an API server, which serves clients. For security reasons our API server isn't open-source, but our API is accessible for everyone, so you can just build your own client for your specific needs or help our community to build an official one. _But also we have a plan to build an embeddable version which can be deployed on your local server._
 
 Our API consists of 4 "sections":
