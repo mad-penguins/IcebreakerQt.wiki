@@ -107,3 +107,5 @@
    > |`id`  |file id           |
    >
    > Returns `true` if file was successfully deleted or `false` when not
+
+All definitions of wrapper methods can be found in [code](https://github.com/mad-penguins/IcebreakerQt/blob/23f971eeebacf2fe3480115b8fdec9d67b0daaa9/include/api/Wrapper.h).
