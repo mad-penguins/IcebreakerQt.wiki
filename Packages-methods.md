@@ -110,7 +110,7 @@
    > [Operation status]() response
 
    > #### C++ wrapper:
-   > Method: `int Wrapper::Packages::upload(Package *pkg)`<br>
+   > Method: `bool Wrapper::Packages::update(Package *pkg)`<br>
    >
    > Parameters:
    > |Name  |Value             |
