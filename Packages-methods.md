@@ -49,6 +49,35 @@
    >
    > Return value:
    > [`Package *`]() or `nullptr` if file not found   
+
++ ### Read all configs
+
+   This method returns all files that marked as configs of a package specified by id of specific user listed on Antarctica server
+   
+   > #### HTTP:
+   > Method: GET<br>
+   > URL: `http://api.antarctica.com/{user}/pkg/{token}/config`
+   >
+   > Parameters:
+   > |Name    |Value             |
+   > |--------|------------------|
+   > |`user`  |user id           |
+   > |`pkg`   |package id        |
+   > |`token` |valid access token|
+   >
+   > Return value:
+   > Multi-object JSON response of [File]()
+
+   > #### C++ wrapper:
+   > Method: `QList<File *> Wrapper::Packages::getConfigs(int id)`<br>
+   >
+   > Parameters:
+   > |Name  |Value             |
+   > |------|------------------|
+   > |`id`  |package id        |
+   >
+   > Return value:
+   > [`QList<File *>`]() (may be empty)
   
 + ### Upload new
 
