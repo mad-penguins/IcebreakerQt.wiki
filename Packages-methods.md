@@ -56,7 +56,7 @@
    
    > #### HTTP:
    > Method: GET<br>
-   > URL: `http://api.antarctica.com/{user}/pkg/{token}/config`
+   > URL: `http://api.antarctica.com/{user}/pkg/{token}/configs`
    >
    > Parameters:
    > |Name    |Value             |
