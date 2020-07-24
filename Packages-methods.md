@@ -48,7 +48,7 @@
    > |`id`  |package id        |
    >
    > Return value:
-   > [`Package *`]() or `nullptr` if file not found   
+   > [`Package *`]() or `nullptr` if package not found   
 
 + ### Read all configs
 
@@ -147,7 +147,7 @@
    > |`pkg` |package object    |
    >
    > Return value:
-   > Returns `true` if package was successfully deleted or `false` when not
+   > Returns `true` if package was successfully updated or `false` when not
  
 + ### Delete by id
 
